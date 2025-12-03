@@ -1,0 +1,223 @@
+transaction_id,product_category,product_name,timestamp
+TXN0200,Bakery,Brown Bread Supa Loaf,3/12/2025 8:40
+TXN0200,Beverages,Kericho Gold Tea Bags,3/12/2025 8:42
+TXN0201,Household,Toss Washing Powder 1kg,3/12/2025 8:45
+TXN0201,Personal Care,Menengai Bar Soap,3/12/2025 8:48
+TXN0202,Frozen Foods,Farmers Choice Sausages 1kg,3/12/2025 8:50
+TXN0202,Cereals,Pilau Masala Spice Mix,3/12/2025 8:53
+TXN0203,Beverages,Coca-Cola Soda 1L,3/12/2025 8:55
+TXN0203,Produce,Sukuma Wiki (Kales) Bunch,3/12/2025 8:58
+TXN0204,Household,Sunlight Dishwashing Liquid,3/12/2025 9:00
+TXN0204,Snacks,Java Cookies Pack,3/12/2025 9:02
+TXN0205,Bakery,Mini Mandazi Pack,3/12/2025 9:05
+TXN0205,Cereals,Kabras Brown Sugar 1kg,3/12/2025 9:08
+TXN0206,Beverages,Minute Maid Mango Juice,3/12/2025 9:10
+TXN0206,Produce,Onions 1kg,3/12/2025 9:12
+TXN0207,Household,Toilet Paper (Hanan) 4 Pack,3/12/2025 9:15
+TXN0207,Personal Care,Nivea Body Lotion 400ml,3/12/2025 9:18
+TXN0208,Beverages,Delamere Yoghurt 250ml,3/12/2025 9:20
+TXN0208,Bakery,Milk Bread Supa Loaf,3/12/2025 9:22
+TXN0209,Cereals,Rice Pishori 2kg,3/12/2025 9:25
+TXN0209,Snacks,Tropical Heat Chevda 500g,3/12/2025 9:27
+TXN0210,Produce,Avocado 1pc,3/12/2025 9:30
+TXN0210,Household,Harpic Toilet Cleaner,3/12/2025 9:32
+TXN0211,Personal Care,Colgate Toothpaste 100ml,3/12/2025 9:35
+TXN0211,Frozen Foods,Kenchic Chicken Drumsticks 1kg,3/12/2025 9:38
+TXN0212,Beverages,Keringet Bottled Water 1L,3/12/2025 9:40
+TXN0212,Cereals,Nduma (Arrowroots) 1kg,3/12/2025 9:42
+TXN0213,Beverages,Chai Bora Tea Leaves,3/12/2025 9:45
+TXN0213,Produce,Bananas (Matoke) 1kg,3/12/2025 9:48
+TXN0214,Snacks,Manji Digestive Biscuits,3/12/2025 9:50
+TXN0214,Household,Dawas Cleaning Powder,3/12/2025 9:52
+TXN0215,Personal Care,Protex Bathing Soap,3/12/2025 9:55
+TXN0215,Cereals,Green Lentils 1kg,3/12/2025 9:58
+TXN0216,Beverages,Fresco Orange Juice 1L,3/12/2025 10:00
+TXN0216,Produce,Carrots 1kg,3/12/2025 10:02
+TXN0217,Bakery,Chapati Pack (Ready-to-Eat),3/12/2025 10:05
+TXN0217,Snacks,Big G Chewing Gum,3/12/2025 10:08
+TXN0218,Household,Jik Bleach 500ml,3/12/2025 10:10
+TXN0218,Personal Care,Vaseline Jelly 250g,3/12/2025 10:12
+TXN0219,Beverages,Sprite 500ml,3/12/2025 10:15
+TXN0219,Cereals,Kamande (Pigeon Peas) 1kg,3/12/2025 10:18
+TXN0220,Produce,Cabbage 1pc,3/12/2025 10:20
+TXN0220,Frozen Foods,Tilapia Fillet 500g,3/12/2025 10:22
+TXN0221,Snacks,Choco Melt Cookies,3/12/2025 10:25
+TXN0221,Bakery,White Bread Festive,3/12/2025 10:28
+TXN0222,Household,Matchbox (Kabras),3/12/2025 10:30
+TXN0222,Personal Care,Geisha Soap Lavender,3/12/2025 10:33
+TXN0223,Beverages,Fanta Orange 500ml,3/12/2025 10:35
+TXN0223,Cereals,Wheat Flour 2kg,3/12/2025 10:38
+TXN0224,Snacks,Cheese Puffs 150g,3/12/2025 10:40
+TXN0224,Produce,Garlic 200g,3/12/2025 10:42
+TXN0225,Bakery,Cinnamon Rolls 4pc,3/12/2025 10:45
+TXN0225,Beverages,Stoney Tangawizi 500ml,3/12/2025 10:48
+TXN0226,Household,Omo Washing Powder 2kg,3/12/2025 10:50
+TXN0226,Personal Care,Safeguard Soap,3/12/2025 10:52
+TXN0227,Frozen Foods,Beef Mince 500g,3/12/2025 10:55
+TXN0227,Cereals,Baking Powder 200g,3/12/2025 10:58
+TXN0228,Beverages,Apple Juice 1L,3/12/2025 11:00
+TXN0228,Produce,Green Peppers 500g,3/12/2025 11:02
+TXN0229,Household,Floor Cleaner 750ml,3/12/2025 11:05
+TXN0229,Snacks,Chocolate Bar 100g,3/12/2025 11:08
+TXN0230,Bakery,Whole Wheat Bread,3/12/2025 11:10
+TXN0230,Cereals,Semolina 1kg,3/12/2025 11:12
+TXN0231,Beverages,Passion Juice 1L,3/12/2025 11:15
+TXN0231,Produce,Spinach Bunch,3/12/2025 11:18
+TXN0232,Household,Glass Cleaner 500ml,3/12/2025 11:20
+TXN0232,Personal Care,Shampoo 400ml,3/12/2025 11:22
+TXN0233,Frozen Foods,Pizza Margherita,3/12/2025 11:25
+TXN0233,Snacks,Nuts Mix 200g,3/12/2025 11:28
+TXN0234,Beverages,Ginger Ale 500ml,3/12/2025 11:30
+TXN0234,Cereals,Basmati Rice 2kg,3/12/2025 11:33
+TXN0235,Bakery,Croissants 6pc,3/12/2025 11:35
+TXN0235,Produce,Cucumber 1pc,3/12/2025 11:38
+TXN0236,Household,Laundry Softener 1L,3/12/2025 11:40
+TXN0236,Personal Care,Deodorant 150ml,3/12/2025 11:42
+TXN0237,Frozen Foods,Fish Fingers 400g,3/12/2025 11:45
+TXN0237,Snacks,Pretzels 250g,3/12/2025 11:48
+TXN0238,Beverages,Energy Drink 250ml,3/12/2025 11:50
+TXN0238,Cereals,Corn Flakes 500g,3/12/2025 11:52
+TXN0239,Produce,Lemon 3pc,3/12/2025 11:55
+TXN0239,Bakery,Baguette,3/12/2025 11:58
+TXN0240,Household,Sponges 5pc,3/12/2025 12:00
+TXN0240,Personal Care,Mouthwash 500ml,3/12/2025 12:02
+TXN0241,Frozen Foods,Vegetable Samosas 20pc,3/12/2025 12:05
+TXN0241,Snacks,Raisins 500g,3/12/2025 12:08
+TXN0242,Beverages,Coffee Beans 250g,3/12/2025 12:10
+TXN0242,Cereals,Quinoa 500g,3/12/2025 12:12
+TXN0243,Produce,Ginger Root 100g,3/12/2025 12:15
+TXN0243,Bakery,Doughnuts 6pc,3/12/2025 12:18
+TXN0244,Household,Trash Bags 30pc,3/12/2025 12:20
+TXN0244,Personal Care,Face Cream 50ml,3/12/2025 12:22
+TXN0245,Frozen Foods,Chicken Breast 1kg,3/12/2025 12:25
+TXN0245,Snacks,Granola Bars 5pc,3/12/2025 12:28
+TXN0246,Beverages,Sparkling Water 1L,3/12/2025 12:30
+TXN0246,Cereals,Couscous 1kg,3/12/2025 12:32
+TXN0247,Produce,Pineapple 1pc,3/12/2025 12:35
+TXN0247,Bakery,Birthday Cake 1kg,3/12/2025 12:38
+TXN0248,Beverages,Brookside Fresh Milk 500ml,4/12/2025 9:10
+TXN0248,Cereals,Unga Wa Dola Maize Flour 2kg,4/12/2025 9:13
+TXN0249,Snacks,Krackles Potato Crisps,4/12/2025 9:15
+TXN0249,Produce,Nyanya (Tomatoes) 1kg,4/12/2025 9:18
+TXN0250,Bakery,Brown Bread Supa Loaf,4/12/2025 9:20
+TXN0250,Beverages,Kericho Gold Tea Bags,4/12/2025 9:22
+TXN0251,Household,Toss Washing Powder 1kg,4/12/2025 9:25
+TXN0251,Personal Care,Menengai Bar Soap,4/12/2025 9:28
+TXN0252,Frozen Foods,Farmers Choice Sausages 1kg,4/12/2025 9:30
+TXN0252,Cereals,Pilau Masala Spice Mix,4/12/2025 9:33
+TXN0253,Beverages,Coca-Cola Soda 1L,4/12/2025 9:35
+TXN0253,Produce,Sukuma Wiki (Kales) Bunch,4/12/2025 9:38
+TXN0254,Household,Sunlight Dishwashing Liquid,4/12/2025 9:40
+TXN0254,Snacks,Java Cookies Pack,4/12/2025 9:42
+TXN0255,Bakery,Mini Mandazi Pack,4/12/2025 9:45
+TXN0255,Cereals,Kabras Brown Sugar 1kg,4/12/2025 9:48
+TXN0256,Beverages,Minute Maid Mango Juice,4/12/2025 9:50
+TXN0256,Produce,Onions 1kg,4/12/2025 9:52
+TXN0257,Household,Toilet Paper (Hanan) 4 Pack,4/12/2025 9:55
+TXN0257,Personal Care,Nivea Body Lotion 400ml,4/12/2025 9:58
+TXN0258,Beverages,Delamere Yoghurt 250ml,4/12/2025 10:00
+TXN0258,Bakery,Milk Bread Supa Loaf,4/12/2025 10:02
+TXN0259,Cereals,Rice Pishori 2kg,4/12/2025 10:05
+TXN0259,Snacks,Tropical Heat Chevda 500g,4/12/2025 10:08
+TXN0260,Produce,Avocado 1pc,4/12/2025 10:10
+TXN0260,Household,Harpic Toilet Cleaner,4/12/2025 10:12
+TXN0261,Personal Care,Colgate Toothpaste 100ml,4/12/2025 10:15
+TXN0261,Frozen Foods,Kenchic Chicken Drumsticks 1kg,4/12/2025 10:18
+TXN0262,Beverages,Keringet Bottled Water 1L,4/12/2025 10:20
+TXN0262,Cereals,Nduma (Arrowroots) 1kg,4/12/2025 10:22
+TXN0263,Beverages,Chai Bora Tea Leaves,4/12/2025 10:25
+TXN0263,Produce,Bananas (Matoke) 1kg,4/12/2025 10:28
+TXN0264,Snacks,Manji Digestive Biscuits,4/12/2025 10:30
+TXN0264,Household,Dawas Cleaning Powder,4/12/2025 10:32
+TXN0265,Personal Care,Protex Bathing Soap,4/12/2025 10:35
+TXN0265,Cereals,Green Lentils 1kg,4/12/2025 10:38
+TXN0266,Beverages,Fresco Orange Juice 1L,4/12/2025 10:40
+TXN0266,Produce,Carrots 1kg,4/12/2025 10:42
+TXN0267,Bakery,Chapati Pack (Ready-to-Eat),4/12/2025 10:45
+TXN0267,Snacks,Big G Chewing Gum,4/12/2025 10:48
+TXN0268,Household,Jik Bleach 500ml,4/12/2025 10:50
+TXN0268,Personal Care,Vaseline Jelly 250g,4/12/2025 10:52
+TXN0269,Beverages,Sprite 500ml,4/12/2025 10:55
+TXN0269,Cereals,Kamande (Pigeon Peas) 1kg,4/12/2025 10:58
+TXN0270,Produce,Cabbage 1pc,4/12/2025 11:00
+TXN0270,Frozen Foods,Tilapia Fillet 500g,4/12/2025 11:02
+TXN0271,Snacks,Choco Melt Cookies,4/12/2025 11:05
+TXN0271,Bakery,White Bread Festive,4/12/2025 11:08
+TXN0272,Household,Matchbox (Kabras),4/12/2025 11:10
+TXN0272,Personal Care,Geisha Soap Lavender,4/12/2025 11:12
+TXN0273,Beverages,Fanta Orange 500ml,4/12/2025 11:15
+TXN0273,Cereals,Wheat Flour 2kg,4/12/2025 11:18
+TXN0274,Snacks,Cheese Puffs 150g,4/12/2025 11:20
+TXN0274,Produce,Garlic 200g,4/12/2025 11:22
+TXN0275,Bakery,Cinnamon Rolls 4pc,4/12/2025 11:25
+TXN0275,Beverages,Stoney Tangawizi 500ml,4/12/2025 11:28
+TXN0276,Household,Omo Washing Powder 2kg,4/12/2025 11:30
+TXN0276,Personal Care,Safeguard Soap,4/12/2025 11:32
+TXN0277,Frozen Foods,Beef Mince 500g,4/12/2025 11:35
+TXN0277,Cereals,Baking Powder 200g,4/12/2025 11:38
+TXN0278,Beverages,Apple Juice 1L,4/12/2025 11:40
+TXN0278,Produce,Green Peppers 500g,4/12/2025 11:42
+TXN0279,Household,Floor Cleaner 750ml,4/12/2025 11:45
+TXN0279,Snacks,Chocolate Bar 100g,4/12/2025 11:48
+TXN0280,Bakery,Whole Wheat Bread,4/12/2025 11:50
+TXN0280,Cereals,Semolina 1kg,4/12/2025 11:52
+TXN0281,Beverages,Passion Juice 1L,4/12/2025 11:55
+TXN0281,Produce,Spinach Bunch,4/12/2025 11:58
+TXN0282,Household,Glass Cleaner 500ml,4/12/2025 12:00
+TXN0282,Personal Care,Shampoo 400ml,4/12/2025 12:02
+TXN0283,Frozen Foods,Pizza Margherita,4/12/2025 12:05
+TXN0283,Snacks,Nuts Mix 200g,4/12/2025 12:08
+TXN0284,Beverages,Ginger Ale 500ml,4/12/2025 12:10
+TXN0284,Cereals,Basmati Rice 2kg,4/12/2025 12:12
+TXN0285,Bakery,Croissants 6pc,4/12/2025 12:15
+TXN0285,Produce,Cucumber 1pc,4/12/2025 12:18
+TXN0286,Household,Laundry Softener 1L,4/12/2025 12:20
+TXN0286,Personal Care,Deodorant 150ml,4/12/2025 12:22
+TXN0287,Frozen Foods,Fish Fingers 400g,4/12/2025 12:25
+TXN0287,Snacks,Pretzels 250g,4/12/2025 12:28
+TXN0288,Beverages,Energy Drink 250ml,4/12/2025 12:30
+TXN0288,Cereals,Corn Flakes 500g,4/12/2025 12:32
+TXN0289,Produce,Lemon 3pc,4/12/2025 12:35
+TXN0289,Bakery,Baguette,4/12/2025 12:38
+TXN0290,Household,Sponges 5pc,4/12/2025 12:40
+TXN0290,Personal Care,Mouthwash 500ml,4/12/2025 12:42
+TXN0291,Frozen Foods,Vegetable Samosas 20pc,4/12/2025 12:45
+TXN0291,Snacks,Raisins 500g,4/12/2025 12:48
+TXN0292,Beverages,Coffee Beans 250g,4/12/2025 12:50
+TXN0292,Cereals,Quinoa 500g,4/12/2025 12:52
+TXN0293,Produce,Ginger Root 100g,4/12/2025 12:55
+TXN0293,Bakery,Doughnuts 6pc,4/12/2025 12:58
+TXN0294,Household,Trash Bags 30pc,4/12/2025 13:00
+TXN0294,Personal Care,Face Cream 50ml,4/12/2025 13:02
+TXN0295,Frozen Foods,Chicken Breast 1kg,4/12/2025 13:05
+TXN0295,Snacks,Granola Bars 5pc,4/12/2025 13:08
+TXN0296,Beverages,Sparkling Water 1L,4/12/2025 13:10
+TXN0296,Cereals,Couscous 1kg,4/12/2025 13:12
+TXN0297,Produce,Pineapple 1pc,4/12/2025 13:15
+TXN0297,Bakery,Birthday Cake 1kg,4/12/2025 13:18
+TXN0298,Beverages,Brookside Fresh Milk 500ml,5/12/2025 10:05
+TXN0298,Cereals,Unga Wa Dola Maize Flour 2kg,5/12/2025 10:08
+TXN0299,Snacks,Krackles Potato Crisps,5/12/2025 10:10
+TXN0299,Produce,Nyanya (Tomatoes) 1kg,5/12/2025 10:12
+TXN0300,Bakery,Brown Bread Supa Loaf,5/12/2025 10:15
+TXN0300,Beverages,Kericho Gold Tea Bags,5/12/2025 10:18
+TXN0301,Household,Toss Washing Powder 1kg,5/12/2025 10:20
+TXN0301,Personal Care,Menengai Bar Soap,5/12/2025 10:22
+TXN0302,Frozen Foods,Farmers Choice Sausages 1kg,5/12/2025 10:25
+TXN0302,Cereals,Pilau Masala Spice Mix,5/12/2025 10:28
+TXN0303,Beverages,Coca-Cola Soda 1L,5/12/2025 10:30
+TXN0303,Produce,Sukuma Wiki (Kales) Bunch,5/12/2025 10:32
+TXN0304,Household,Sunlight Dishwashing Liquid,5/12/2025 10:35
+TXN0304,Snacks,Java Cookies Pack,5/12/2025 10:38
+TXN0305,Bakery,Mini Mandazi Pack,5/12/2025 10:40
+TXN0305,Cereals,Kabras Brown Sugar 1kg,5/12/2025 10:42
+TXN0306,Beverages,Minute Maid Mango Juice,5/12/2025 10:45
+TXN0306,Produce,Onions 1kg,5/12/2025 10:48
+TXN0307,Household,Toilet Paper (Hanan) 4 Pack,5/12/2025 10:50
+TXN0307,Personal Care,Nivea Body Lotion 400ml,5/12/2025 10:52
+TXN0308,Beverages,Delamere Yoghurt 250ml,5/12/2025 10:55
+TXN0308,Bakery,Milk Bread Supa Loaf,5/12/2025 10:58
+TXN0309,Cereals,Rice Pishori 2kg,5/12/2025 11:00
+TXN0309,Snacks,Tropical Heat Chevda 500g,5/12/2025 11:02
+TXN0310,Produce,Avocado 1pc,5/12/2025 11:05
+TXN0310,Household,Harpic Toilet Cleaner,5/12/2025 11:08
